@@ -1,6 +1,6 @@
 import express from "express"
 import dotenv from "dotenv"
-import mongoose from "mongose"
+import mongoose from "mongoose"
 
 dotenv.config()
 
@@ -14,10 +14,12 @@ const serverConnect = async () => {
         app.listen(PORT, () => console.log(`server is running on ${PORT}`))
         console.log("server connected properly")
     } catch (error) {
-        {message: "server error"}
+        console.error( "server error", error)
     }
 }
 app.get("/", (req,res) => {
     res.send("Hello world")
 })
+serverConnect();
+
 
