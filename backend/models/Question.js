@@ -13,7 +13,16 @@ const QuestionSchema = new mongoose.Schema({
     level: {
         type: String,
         enum: ["beginner", "intermediate", "FAANG"],
-        required: "beginner"
+        default: "beginner"
+    },
+    type: {
+        required: true,
+        type:String,
+        enum: ["technical", "behavioural"]
+    },
+    modelAnswer: {
+        type: String,
+        required: false
     }
 }, { timestamps: true })
 
