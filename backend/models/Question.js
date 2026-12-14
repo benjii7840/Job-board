@@ -9,12 +9,11 @@ const QuestionSchema = new mongoose.Schema({
     topic: {
         type: String,
         required: true,
-        select: false
-    },
+        },
     level: {
         type: String,
         enum: ["beginner", "intermediate", "FAANG"],
-        default: "beginner"
+        required: "beginner"
     }
 }, { timestamps: true })
 
